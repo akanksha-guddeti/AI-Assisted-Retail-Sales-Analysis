@@ -28,5 +28,8 @@ Interactive Power BI dashboard coming soon.
 - Project Documentation (.docx)
 - Dashboard Screenshot (.png)
 
+## Dashboard
+<img width="1362" height="783" alt="Dashboard" src="https://github.com/user-attachments/assets/7bc82d55-345a-483b-9e9b-cf018d2c13c3" />
+
 ## Author
 Akanksha Guddeti
